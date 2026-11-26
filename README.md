@@ -58,7 +58,7 @@ image = np.zeros((500, 500, 3), dtype=np.uint8)
 
 # Add text on the image using cv2.putText
 font = cv2.FONT_HERSHEY_SIMPLEX
-cv2.putText(image, 'Hello World', (100, 250), font, 1,
+cv2.putText(image, 'DAKSHA SUBBAIAN', (100, 250), font, 1,
             (255, 255, 255), 2, cv2.LINE_AA)
 
 # Display the input image
@@ -92,11 +92,16 @@ plt.show()
 
 ## Output
 
-<img width="481" height="503" alt="image" src="https://github.com/user-attachments/assets/080520ba-6758-40cc-9176-4c4f31972f65" />
+<img width="603" height="612" alt="image" src="https://github.com/user-attachments/assets/a63417d2-a977-475d-9aae-fd7c67336156" />
 
-<img width="486" height="510" alt="image" src="https://github.com/user-attachments/assets/84262819-6212-4a43-9aae-f8a84365169c" />
 
-<img width="485" height="510" alt="image" src="https://github.com/user-attachments/assets/2ad95dd7-c5c2-4938-b7f9-7707dc6e0c28" />
+<img width="477" height="510" alt="image" src="https://github.com/user-attachments/assets/c119875f-4d82-4156-84cc-eb2ee0edf7a7" />
+
+
+<img width="483" height="508" alt="image" src="https://github.com/user-attachments/assets/debcd6c0-9d11-4245-90b9-bbd6e1e19557" />
+
+<img width="481" height="511" alt="image" src="https://github.com/user-attachments/assets/74c7b7d6-986c-48c7-b85f-134b311538e5" />
+
 
 
 ## Result
